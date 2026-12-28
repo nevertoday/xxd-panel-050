@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 050｜Travel Postcard: turns a photo into a premium minimalist flat-vector travel poster made for that place or subject — one clear focal point with two to four supporting details of local life, simple geometric shapes, soft outlines, even line weight and flat colour with no texture, gradients or heavy shadows, in airy pale blues, mist blue and sky blue balanced by ivory, cream, soft grey-green and a touch of dusty rose. If people appear, only three to six small figures. A short title top-left or in open space with one understated tagline and a few tiny notes. Each result gets its own layout. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-050 or asks for a minimalist flat travel poster, vector postcard or airy-blue travel branding from a photo.",
-  "short_description": "旅行明信片：把照片画成空气蓝调、极简扁平矢量的专属旅行海报",
+  "short_description": "雾蓝晴空景·极简矢量平涂·日系文件夹：把照片画成空气蓝调、极简扁平矢量的专属旅行海报",
   "zh-CN": {
-    "name": "旅行明信片",
+    "name": "雾蓝晴空景·极简矢量平涂·日系文件夹",
+    "old_name": "旅行明信片",
+    "open": "像给随手拍搬了次家，从暗处挪进雾蓝晴天。主角还在，四周换成扁平新景，角落排着英文小字。",
+    "points": [
+      {
+        "title": "给炖鸡摆出茶席",
+        "text": "香菇炖鸡那张，浓褐色的一锅原本在黑灶台上。画里挪到浅灰绿桌面，配着灰绿枝叶和粉花筷托。油亮的砂锅菜跟清淡茶席凑在一块，把下饭菜摆出了茶会架势。",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "把火苗借去点月亮",
+        "text": "蜡烛蛋糕那张，黑桌后换成了夜窗，桌上添了白杯子和小白花。火苗那点暖黄借到了窗外，点亮弯月和灯火。冷蓝夜色里有了这些呼应，屋里屋外融成一片。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "这画法要舍掉杂乱背景和地标堆积。留住主角，补两到四个生活线索，比如窗景或碗筷。配色收进雾蓝和奶油白，纯平涂不加渐变，画面才清爽。",
+    "trick_prompt": "极简扁平矢量插画，保留主体，补两到四个生活线索。雾蓝配奶油白平涂，少量灰粉点缀，不用渐变，留白排短英文。",
+    "when": "背景暗或乱的生活照：灶台上的热菜、暗桌上的甜点、电线密布的街景。",
     "tagline": "把每张照片画成一张为它量身定制的空气蓝极简旅行海报。",
     "look": "画面围绕照片里一个最有代表性的焦点展开，再配两到四个说明当地生活或环境气质的小元素，比如街道、岸边、庭院或一角室内；需要人物时只放三到六个小人，不设主角。画法是高级极简扁平矢量：简洁几何形、柔和轮廓、统一线重、平涂色块，没有纹理、渐变和厚重阴影。主色是浅粉蓝、雾蓝、天空蓝，用象牙白、奶油白、柔和灰绿平衡，只有一点灰粉色点缀。文字是左上或留白处的一个短标题，配一句克制的标语和少量小字，每张的构图都不重复。",
     "traits": ["定制旅行场景", "空气蓝", "极简平涂", "编辑留白", "地点身份"],

@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-050"
-  short_description: "旅行明信片：把照片画成空气蓝调、极简扁平矢量的专属旅行海报"
+  short_description: "雾蓝晴空景·极简矢量平涂·日系文件夹：把照片画成空气蓝调、极简扁平矢量的专属旅行海报"
   default_prompt: "Use $xxd-panel-050 to turn my photo into Travel Postcard artwork."
 
 policy:
