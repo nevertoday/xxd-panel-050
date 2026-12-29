@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 050｜Travel Postcard
+# XXD Panel 050｜Misty Blue Sky · Minimal Flat Vector · Japanese File Folder
 
 **Turns each photo into its own airy-blue minimalist travel poster.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It feels like moving a casual snapshot out of the dark and into a misty blue day. The main subject stays put, the surroundings turn into a flat new scene, and small English type sits neatly in the corners.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2091461184516227185"><img src="./assets/examples/sample-03.jpg" alt="A tea setting for chicken stew"></a><br><strong>A tea setting for chicken stew</strong><br>In the mushroom and chicken stew shot, the pot of dark brown stew starts out on a black hob. In the illustration, it moves onto a pale grey-green tabletop, with a pink flower chopstick rest in front of it and a grey-green leafy branch in the background. Pairing a glossy claypot dish with such a light tea setting gives a hearty meal made to go with rice the air of a tea party.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Borrowing the flame for the moon"><br><strong>Borrowing the flame for the moon</strong><br>In the candlelit cake shot, the space behind the black table becomes a night window, with a white mug and small white flowers added to the table. The warm yellow of the candle flame carries outside, lighting up the crescent moon and distant lights. Those small echoes pull the cool blue night together, so indoors and outdoors blend into one scene.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Minimal flat vector illustration works by leaving out cluttered backgrounds and crammed-in landmarks. Keep the main subject, then add two to four everyday details, like a window view or bowls and chopsticks. Narrowing the palette to mist blue and cream white in pure flat colour with no gradients is what gives the frame its crisp, airy feel.
+
+Copy this line:
+
+> Minimal flat vector illustration, keeping the main subject and adding 2 to 4 everyday details. Flat colour blocks in mist blue and cream white with small dusty rose accents, no gradients, generous open space with short English text.
+
+**When to use it:** Everyday photos with dark or cluttered backgrounds: a hot dish on the hob, dessert on a dark table, or a street tangled in overhead wires.
+
+**Formerly:** Travel Postcard<br>**Keywords:** Made-to-measure travel scene · Airy blue · Minimal flat colour · Editorial whitespace · Sense of place
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 050 prompt.
 
-- **What it looks like:** The picture is built around the one most telling focal point in the photo, plus two to four small details of local life or atmosphere such as a street, a shoreline, a courtyard or a corner of a room; if people are needed, there are only three to six small figures and no single lead. It is drawn as premium minimalist flat vector art: simple geometric shapes, soft outlines, even line weight and flat colour, with no texture, gradients or heavy shadows. The main colours are pale blue, mist blue and sky blue, balanced with ivory, cream and soft grey-green and only a touch of dusty rose. Text is one short title at the top left or in open space, with one understated tagline and a few small notes, and no two layouts are the same.
-- **Keywords:** Made-to-measure travel scene · Airy blue · Minimal flat colour · Editorial whitespace · Sense of place
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
